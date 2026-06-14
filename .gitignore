@@ -1,0 +1,29 @@
+# Binaries
+bin/
+/resolver
+/xray-utils
+/xray-config-resolver
+
+# Generated files
+xray.generated_*.json
+
+# IDE
+.idea/
+*.iml
+
+# OpenCode internal
+.omo/
+.opencode/
+
+# Test artifacts
+*.test
+*.out
+coverage.out
+
+# OS
+.DS_Store
+*.swp
+*.swo
+
+# Go
+vendor/
